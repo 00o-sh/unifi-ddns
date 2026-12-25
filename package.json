@@ -1,6 +1,6 @@
 {
 	"name": "unifi-ddns",
-	"version": "3.0.1",
+	"version": "3.4.0",
 	"private": true,
 	"scripts": {
 		"deploy": "wrangler deploy",
@@ -11,15 +11,14 @@
 		"cf-typegen": "wrangler types"
 	},
 	"devDependencies": {
-		"@cloudflare/vitest-pool-workers": "^0.5.2",
-		"@cloudflare/workers-types": "^4.20241230.0",
-		"@vitest/coverage-istanbul": "^2.1.8",
-		"typescript": "^5.5.2",
-		"vitest": "2.1.8",
-		"wrangler": "^3.60.3"
+		"@cloudflare/workers-types": "5.20261217.1",
+		"@vitest/coverage-v8": "5.1.2",
+		"typescript": "7.1.2",
+		"vitest": "5.1.2",
+		"wrangler": "4.176.2"
 	},
 	"dependencies": {
-		"@cloudflare/types": "^6.29.1",
-		"cloudflare": "^3.5.0"
+		"@cloudflare/types": "8.0.1",
+		"cloudflare": "7.5.0"
 	}
 }
